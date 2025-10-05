@@ -1,0 +1,113 @@
+Django Beginner Tutorial
+
+- Install pip on Windows using Git Bash
+
+	curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py
+
+	python get-pip.py
+
+	- Add installation directory to the PATH
+
+	C:\Users\cpidudhonuk75\AppData\Local\Programs\Python\Python313\Scripts
+
+	- verify 
+
+		pip --version
+
+	- In recent versions of Python (June 2025) you don't need to install virtual environment. All you have to do is 
+	to create it and activate it.
+
+		pip install virtualenv 
+
+	- If it was already installed the logs will indicate that these packages are already present and need no update
+
+
+	- Create your virtual environment and name it env or something else. Next you'll need to activate it
+
+		python -m venv env
+
+	- Now we need to activate the virtual environment
+
+		source env/Scripts/activate
+
+	- Install Django
+
+		pip install django
+
+	- create your django project. You can check how to do this at https://docs.djangoproject.com/en/5.2/intro/tutorial01/ website
+
+		django-admin startproject projectname .
+
+	 - Open the project in vs code
+
+		code .
+		
+	- open the virtual environment in bash terminal and run the site server
+
+		source env/Scripts/activate
+		
+		- For running the development server)
+
+		py manage.py runserver 
+
+		- For creating a new app
+
+		python manage.py startapp <app_name>
+
+		- for creating the super user
+
+		python manage.py createsuperuser
+
+		- For changing the password :
+
+		python manage.py changepassword <your_user_name>
+
+		- For creating tables:
+
+		python manage.py makemigrations
+
+
+
+	- __init__.py  
+
+		Before understanding what is the __init__.py file's purpose, we need to undestand the following. 
+		A package is a folder that contains a collection of modules. 
+		Modules are python files that describe Functions, classes and variables. 
+
+	So, adding a python folder containing __init__.py tells python interpreter that this folder is no more a simple folder, 
+	it is rather a package. So it means we cannot delete this file because if we do we will not be able to import modules 
+	from one package to another. It helps code reuse
+
+
+	- wsgi.py file (Web Server gateway interface)
+
+		It is used for deploying the application on the production server like Apache or Nginx.
+		It is a specification that describes how a server should interact with a web applicaton
+		
+	- asgi.py (Asynchronous Server Gateway Interface)
+
+		It works like wsgi.py but comes with some additional functionalities. beginners are not expected to understand the 
+		code returned here
+
+	- urls.py (Universal Resource locator)
+
+		It contains all the endpoints that we should have for our web site. It is used to provide the address of the resources
+		such as images, web pages, website etc
+
+
+		Settings file is used for adding all the configurations of our Django project.
+
+
+	
+
+
+
+		
+
+
+
+
+	
+	
+	 
+
